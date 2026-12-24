@@ -96,7 +96,7 @@
 
 .about__stats {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 18px;
   margin-top: 56px;
   padding: 30px;

@@ -13,6 +13,7 @@ import About from './pages/About.jsx'
 import Skills from './pages/Skills.jsx'
 import Projects from './pages/Projects.jsx'
 import Contacts from './pages/Contacts.jsx'
+import Services from './pages/Services.jsx'
 import NotFound from './pages/NotFound.jsx'
 
 // При переходе на другую страницу прокручиваем наверх
@@ -38,6 +39,7 @@ export default function App() {
             <Route path="/about" element={<About />} />
             <Route path="/skills" element={<Skills />} />
             <Route path="/projects" element={<Projects />} />
+            <Route path="/services" element={<Services />} />
             <Route path="/contacts" element={<Contacts />} />
             <Route path="/home" element={<Navigate to="/" replace />} />
             <Route path="*" element={<NotFound />} />
