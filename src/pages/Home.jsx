@@ -73,19 +73,26 @@ export default function Home() {
       {/* ================= УСЛУГИ ================= */}
       <section className="section container">
         <Reveal>
-          <span className="eyebrow">Что я делаю</span>
-          <h2 className="section-title">Услуги</h2>
+          <div className="section-head">
+            <div>
+              <span className="eyebrow">Что я делаю</span>
+              <h2 className="section-title">Услуги</h2>
+            </div>
+            <Link to="/services" className="link-arrow">
+              Полный прайс и условия <span aria-hidden="true">→</span>
+            </Link>
+          </div>
         </Reveal>
 
         <div className="services">
           {services.map((s, i) => (
             <Reveal key={s.title} delay={i * 90}>
-              <article className="service card">
+              <Link to="/services" className="service card">
                 <span className="service__num">0{i + 1}</span>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
                 <span className="service__price">{s.price}</span>
-              </article>
+              </Link>
             </Reveal>
           ))}
         </div>

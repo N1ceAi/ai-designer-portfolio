@@ -25,6 +25,7 @@ export default function Footer() {
             <Link to="/about">Обо мне</Link>
             <Link to="/skills">Скиллы</Link>
             <Link to="/projects">Работы</Link>
+            <Link to="/services">Услуги</Link>
             <Link to="/contacts">Контакты</Link>
           </nav>
 

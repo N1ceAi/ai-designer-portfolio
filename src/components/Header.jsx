@@ -8,6 +8,7 @@ const links = [
   { to: '/about', label: 'Обо мне' },
   { to: '/skills', label: 'Скиллы' },
   { to: '/projects', label: 'Работы' },
+  { to: '/services', label: 'Услуги' },
   { to: '/contacts', label: 'Контакты' },
 ]
 

@@ -9,7 +9,7 @@ export default function About() {
       <Reveal>
         <span className="eyebrow">Кто я</span>
         <h1 className="page-title">
-          Дизайн, который <span className="gradient-text">ускоряют нейросети</span>
+          Визуал, который <span className="gradient-text">решает задачу</span>
         </h1>
         <p className="page-lead">{profile.tagline}</p>
       </Reveal>
@@ -21,7 +21,7 @@ export default function About() {
             <img src={`${import.meta.env.BASE_URL}avatar.jpg`} alt={`${profile.name} — ${profile.role}`} />
             <div className="about__photo-caption">
               <strong>{profile.name}</strong>
-              <span>{profile.location}</span>
+              <span>{profile.role} · {profile.location}</span>
             </div>
           </div>
         </Reveal>
@@ -35,11 +35,11 @@ export default function About() {
             <ul className="about__facts">
               <li>
                 <span>Опыт</span>
-                <strong>3+ года в дизайне</strong>
+                <strong>6 лет в дизайне</strong>
               </li>
               <li>
-                <span>Образование</span>
-                <strong>{about.education}</strong>
+                <span>Направления</span>
+                <strong>E-commerce, маркетплейсы, соцсети</strong>
               </li>
               <li>
                 <span>Формат</span>

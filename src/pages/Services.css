@@ -1,0 +1,256 @@
+/* ================= ПРАЙС-ЛИСТ ================= */
+
+.price-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.price-head .section-title {
+  margin-bottom: 0;
+}
+
+.price-head__hint {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--text-mute);
+}
+
+.price {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.price__row {
+  display: grid;
+  grid-template-columns: 46px 1fr auto;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 26px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.25s var(--ease);
+}
+
+.price__row:last-child {
+  border-bottom: none;
+}
+
+.price__row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.price__num {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text-mute);
+  letter-spacing: 0.08em;
+}
+
+.price__body h3 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.price__body p {
+  margin-top: 4px;
+  font-size: 13.5px;
+  color: var(--text-mute);
+}
+
+.price__value {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* выделяем два главных тарифа */
+.price__row:nth-child(-n + 2) {
+  background: linear-gradient(90deg, rgba(139, 92, 246, 0.09), transparent 70%);
+}
+
+/* ================= ЧЕКЛИСТ ================= */
+
+.checklist {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  counter-reset: none;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.checklist__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition: border-color 0.25s var(--ease), background 0.25s var(--ease);
+}
+
+.checklist__item:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-hover);
+}
+
+.checklist__num {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--accent-2);
+  padding-top: 3px;
+  flex-shrink: 0;
+}
+
+.checklist__item strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.checklist__item p {
+  font-size: 14px;
+  color: var(--text-dim);
+}
+
+/* ================= УСЛОВИЯ ================= */
+
+.terms {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.term {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.term__icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--accent-soft);
+  border: 1px solid rgba(139, 92, 246, 0.28);
+  color: var(--accent-2);
+  font-size: 15px;
+}
+
+.term h3 {
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+
+.term p {
+  font-size: 14.5px;
+  color: var(--text-dim);
+  line-height: 1.65;
+}
+
+/* ================= НЕСТАНДАРТНЫЙ ЗАПРОС ================= */
+
+.custom {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  padding: 44px 40px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-strong);
+  background: linear-gradient(140deg, rgba(139, 92, 246, 0.14), rgba(34, 211, 238, 0.05));
+}
+
+.custom__glow {
+  position: absolute;
+  top: -60%;
+  right: -10%;
+  width: 520px;
+  height: 340px;
+  background: radial-gradient(closest-side, rgba(139, 92, 246, 0.5), transparent);
+  filter: blur(70px);
+  pointer-events: none;
+}
+
+.custom__text {
+  position: relative;
+  max-width: 560px;
+}
+
+.custom__text h2 {
+  font-size: clamp(24px, 3.4vw, 34px);
+  margin-bottom: 12px;
+}
+
+.custom__text p {
+  color: var(--text-dim);
+  font-size: 16px;
+}
+
+.custom__actions {
+  position: relative;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ================= АДАПТИВ ================= */
+
+@media (max-width: 1000px) {
+  .terms {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .price__row {
+    grid-template-columns: 34px 1fr auto;
+    gap: 12px;
+    padding: 16px 18px;
+  }
+  .price__body h3 {
+    font-size: 14.5px;
+  }
+  .price__value {
+    font-size: 16px;
+  }
+  .checklist {
+    grid-template-columns: 1fr;
+  }
+  .terms {
+    grid-template-columns: 1fr;
+  }
+  .custom {
+    padding: 26px 22px;
+  }
+  .custom__actions .btn {
+    flex: 1 1 100%;
+  }
+}
